@@ -26,20 +26,20 @@
 
     /* Headline */
     .content{
-      position:relative;z-index:6;display:flex;flex-direction:column;gap:6px;padding:8px 20px;color:var(--text);max-width:720px
+      position:relative;z-index:6;display:flex;flex-direction:column;gap:4px;padding:12px 20px;color:var(--text);max-width:720px;height:100%;justify-content:center;
     }
-    .kicker{font-size:13px;color:rgba(230,238,248,0.7);letter-spacing:1px}
-    .title{font-size:28px;font-weight:700;line-height:1.05;display:flex;gap:12px;align-items:center}
-    .title .emoji{font-size:28px}
-    .subtitle{color:rgba(230,238,248,0.8);font-size:14px}
+    .kicker{font-size:13px;color:rgba(230,238,248,0.7);letter-spacing:1px;font-weight:500;}
+    .title{font-size:24px;font-weight:700;line-height:1.1;display:flex;gap:8px;align-items:flex-start;}
+    .title .emoji{font-size:24px;line-height:1;}
+    .subtitle{color:rgba(230,238,248,0.8);font-size:13px;font-weight:400;}
 
     /* small card showing roles */
-    .roles{display:flex;gap:8px;margin-top:12px}
-    .role-pill{background:var(--glass);padding:8px 12px;border-radius:999px;font-weight:600;font-size:13px;color:var(--text);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.02)}
+    .roles{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap;}
+    .role-pill{background:var(--glass);padding:6px 10px;border-radius:999px;font-weight:600;font-size:11px;color:var(--text);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.02);line-height:1.1;}
 
     /* Typewriter cursor */
-    .typing{font-weight:700;color:#fff}
-    .cursor{display:inline-block;width:2px;height:1.05em;background:var(--text);margin-left:6px;vertical-align:middle;animation:blink 1s steps(2) infinite}
+    .typing{font-weight:700;color:#fff;font-size:13px;line-height:1.2;}
+    .cursor{display:inline-block;width:2px;height:14px;background:var(--text);margin-left:4px;vertical-align:middle;animation:blink 1s steps(2) infinite;}
     @keyframes blink{50%{opacity:0}}
 
     /* Responsive */
@@ -132,21 +132,21 @@
 
       <!-- Foreground content (text + pills) -->
       <div class="content">
-        <div class="kicker">Hi, I'm</div>
-        <div class="title">
-          <span class="emoji">👋</span>
-          <div>
-            <div style="display:flex;align-items:center;gap:8px">
-              <div style="font-size:26px">Rajat Pandey</div>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="rgba(255,255,255,0.12)"/><rect x="6" y="6" width="12" height="12" rx="3" fill="url(#g1)"/></svg>
+        <div class="kicker" style="margin-bottom:4px;">Hi, I'm</div>
+        <div class="title" style="margin-bottom:6px;">
+          <span class="emoji" style="margin-right:6px;">👋</span>
+          <div style="flex:1;">
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:3px;">
+              <div style="font-size:24px;line-height:1.1;">Rajat Pandey</div>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink:0;"><circle cx="12" cy="12" r="10" stroke="rgba(255,255,255,0.12)"/><rect x="6" y="6" width="12" height="12" rx="3" fill="url(#g1)"/></svg>
             </div>
-            <div class="subtitle">Full Stack Developer • UI/UX Enthusiast</div>
+            <div class="subtitle" style="line-height:1.2;">Full Stack Developer • AI Engineer • UI/UX Enthusiast</div>
           </div>
         </div>
 
         <!-- Typewriter-like short rotating titles -->
-        <div style="display:flex;align-items:center;gap:8px">
-          <div class="typing" id="typeText">Building beautiful, usable interfaces</div>
+        <div style="display:flex;align-items:center;gap:8px;margin-top:8px;margin-bottom:8px;">
+          <div class="typing" id="typeText" style="min-height:16px;line-height:1.2;">Building beautiful, usable interfaces</div>
           <div class="cursor" aria-hidden="true"></div>
         </div>
 
